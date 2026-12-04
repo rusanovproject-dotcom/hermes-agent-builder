@@ -1,0 +1,13 @@
+# В репозитории хранятся только перечисленные файлы дистрибутива.
+*
+!/.gitignore
+!/distribution.yaml
+!/SOUL.md
+!/README.md
+!/skills/
+!/skills/hermes-builder/
+!/skills/hermes-builder/SKILL.md
+!/skills/hermes-builder/references/
+!/skills/hermes-builder/references/methodology.md
+!/skills/hermes-builder/references/diagnostics.md
+!/skills/hermes-builder/references/sources.md
