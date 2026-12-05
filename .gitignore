@@ -4,6 +4,10 @@
 !/distribution.yaml
 !/SOUL.md
 !/README.md
+!/AGENTS.md
+!/.codex/
+!/.codex/agents/
+!/.codex/agents/hermes-builder.toml
 !/skills/
 !/skills/hermes-builder/
 !/skills/hermes-builder/SKILL.md
@@ -11,6 +15,7 @@
 !/skills/hermes-builder/references/methodology.md
 !/skills/hermes-builder/references/diagnostics.md
 !/skills/hermes-builder/references/sources.md
+!/skills/hermes-builder/references/onboarding.md
 
 !/docs/
 !/docs/telegram-vps.md
