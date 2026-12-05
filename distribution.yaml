@@ -1,6 +1,32 @@
 name: hermes-builder
-version: "1.0.0"
-description: "Мастер Hermes — собирает, дорабатывает и проверяет помощников в Hermes Agent."
+version: "1.1.0"
+hermes_requires: ">=0.23.6"
+description: "Мастер Hermes — собирает агентов и ведёт разработку со встроенными навыками Мэтта Покока."
 distribution_owned:
   - SOUL.md
+  - licenses/mattpocock-skills.LICENSE
+  - skills/ask-matt/
+  - skills/chief-of-staff/
+  - skills/code-review/
+  - skills/codebase-design/
+  - skills/diagnosing-bugs/
+  - skills/domain-modeling/
+  - skills/grill-me/
+  - skills/grill-with-docs/
+  - skills/grilling/
+  - skills/handoff/
   - skills/hermes-builder/
+  - skills/hermes-chief-of-staff/
+  - skills/implement/
+  - skills/implement-spec/
+  - skills/pr/
+  - skills/prototype/
+  - skills/research/
+  - skills/retro/
+  - skills/setup-matt-pocock-skills/
+  - skills/tdd/
+  - skills/to-spec/
+  - skills/to-tickets/
+  - skills/triage/
+  - skills/wayfinder/
+  - skills/writing-for-agents/
