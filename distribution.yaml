@@ -1,5 +1,5 @@
 name: hermes-builder
-version: "1.1.0"
+version: "1.2.0"
 hermes_requires: ">=0.23.6"
 description: "Мастер Hermes — собирает агентов и ведёт разработку со встроенными навыками Мэтта Покока."
 distribution_owned:
